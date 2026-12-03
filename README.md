@@ -7,7 +7,7 @@ It uses standard-library HTTP and `jsonschema` for contract checks.
 
 ## Start
 
-Install [uv](https://docs.astral.sh/uv/getting-started/installation/) **0.13.7 or later
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) **0.13.12 or later
 in the 0.13 series**. Python **3.15** is required. `uv` can install it for you.
 
 ```sh
